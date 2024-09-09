@@ -7,7 +7,7 @@ Large field-of-view miniature microscope for freely moving mice and bigger anima
 <p align="center">
   <img align="center" width="205" height="303" src="https://github.com/Aharoni-Lab/MiniLFOV-Light/blob/main/img/Fig1-v14_A1.png">
 </p>
-<p dir="auto"><strong>All information, guides, and tutorials can be found on the <a href="https://github.com/Aharoni-Lab/MiniXL/wiki">MiniLFOV-Light Wiki Page</a>.</strong></p>
+<p dir="auto"><strong>All information, guides, and tutorials can be found on the <a href="https://github.com/Aharoni-Lab/MiniXL/wiki">MiniXL Wiki Page</a>.</strong></p>
 <p dir="auto"><strong>Make sure to click Watch and Star in the upper right corner of this page to get updates on new features and releases.</strong></p>
 <p align="center" dir="auto">
 <p dir="auto">The MiniXL is designed to extend the capabilities of the UCLA Miniscope for imaging in freely moving mice, and imaging to larger rodents and non-human primates. This system is capable of multiple imaging configurations, including deep brain imaging using implanted optical probes and cortical imaging through cranial windows. Some feature highlights are listed below.</p>
